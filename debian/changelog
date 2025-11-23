@@ -1,0 +1,5 @@
+node-qr-scanner (1.4.2-1) UNRELEASED; urgency=medium
+
+  * Initial release (Closes: #nnnn)
+
+ -- Jongmin Kim <jmkim@debian.org>  Sun, 23 Nov 2025 18:29:23 +0900
